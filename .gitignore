@@ -26,3 +26,6 @@ mono_crash.*.json
 # *.pck
 *.vsidx
 /.vs
+
+# Local settings overrides (tools/run_stage0.ps1)
+override.cfg
